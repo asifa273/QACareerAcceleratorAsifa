@@ -1,0 +1,21 @@
+{
+  "name": "qacareeracceleratorasifa",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/asifa273/QACareerAcceleratorAsifa.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/asifa273/QACareerAcceleratorAsifa/issues"
+  },
+  "homepage": "https://github.com/asifa273/QACareerAcceleratorAsifa#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12"
+  }
+}
